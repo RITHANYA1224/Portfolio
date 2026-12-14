@@ -358,11 +358,11 @@ export const achievements = {
     }
   ],
   leetcodeStreak: {
-    title: "185+ Day Coding Streak",
+    title: "283 Day Coding Streak",
     platform: "LeetCode",
-    metric: "185+ Days",
+    metric: "283 Days",
     profileUrl: socialLinks.leetcode,
-    desc: "Maintaining a 185+ day coding streak on LeetCode, consistently practicing Java programming."
+    desc: "Maintaining a 283-day coding streak on LeetCode, consistently practicing Java programming."
   }
 };
 
