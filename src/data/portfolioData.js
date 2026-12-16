@@ -46,8 +46,8 @@ export const aboutTabs = [
   {
     id: "discipline",
     label: "Coding Discipline",
-    heading: "185+ Day Problem-Solving Streak on LeetCode",
-    content: "Maintaining a continuous 185+ day coding streak on LeetCode, consistently practicing Java programming and logical problem solving."
+    heading: "285 Day Problem-Solving Streak on LeetCode",
+    content: "Maintaining a continuous 285-day coding streak on LeetCode, consistently practicing Java programming and logical problem solving."
   }
 ];
 
@@ -355,14 +355,36 @@ export const achievements = {
       tag: "Global Innovation Program",
       desc: "Participated in Samsung Solve for Tomorrow Hackathon, designing impactful tech solutions for community and societal challenges.",
       images: []
+    },
+    {
+      id: "sih-2026",
+      title: "Smart India Hackathon 2026",
+      organization: "Ministry of Education / AICTE, Govt. of India",
+      date: "08.09.2026",
+      team: "Team BYTE HATS",
+      role: "Hackathon Participant",
+      tag: "National Hackathon",
+      desc: "Participating as Team BYTE HATS in Smart India Hackathon 2026, developing LUNARIS-X, an adaptive multi-scale lunar image registration solution to align Chandrayaan-2 images with high-resolution lunar reference images across varying resolutions, illumination and viewing conditions.",
+      images: [
+        {
+          url: "/assets/hackathons/sih-2026-1.jpg",
+          label: "01 — Project Evaluation",
+          caption: "Team BYTE HATS presenting LUNARIS-X during Smart India Hackathon 2026 evaluation (08.09.2026)"
+        },
+        {
+          url: "/assets/hackathons/sih-2026-2.jpg",
+          label: "02 — Mentor Review",
+          caption: "Reviewing LUNARIS-X multi-scale lunar image registration solution with faculty mentor at SKCT"
+        }
+      ]
     }
   ],
   leetcodeStreak: {
-    title: "283 Day Coding Streak",
+    title: "285 Day Coding Streak",
     platform: "LeetCode",
-    metric: "283 Days",
+    metric: "285 Days",
     profileUrl: socialLinks.leetcode,
-    desc: "Maintaining a 283-day coding streak on LeetCode, consistently practicing Java programming."
+    desc: "Maintaining a 285-day coding streak on LeetCode, consistently practicing Java programming."
   }
 };
 
@@ -489,6 +511,28 @@ export const certifications = [
     date: "Jan-Apr 2026",
     certificateImage: "/assets/certifications/introduction-to-large-language-models.png",
     downloadName: "Rithanya_S_NPTEL_LLM_Certificate.png",
+    credentialUrl: null
+  },
+  {
+    id: 13,
+    title: "Natural Language Processing",
+    subtitle: "Elite Certification — IIT Kharagpur / Swayam",
+    issuer: "NPTEL (IIT Kharagpur)",
+    category: "AI & Data Science",
+    date: "Jul-Oct 2026",
+    certificateImage: "/assets/certifications/natural-language-processing.jpg",
+    downloadName: "Rithanya_S_NPTEL_NLP_Certificate.jpg",
+    credentialUrl: null
+  },
+  {
+    id: 14,
+    title: "Ethical Hacking",
+    subtitle: "Elite Certification — IIT Kharagpur / Swayam",
+    issuer: "NPTEL (IIT Kharagpur)",
+    category: "Security & Systems",
+    date: "Jul-Oct 2026",
+    certificateImage: "/assets/certifications/ethical-hacking.jpg",
+    downloadName: "Rithanya_S_NPTEL_Ethical_Hacking_Certificate.jpg",
     credentialUrl: null
   }
 ];
