@@ -534,6 +534,17 @@ export const certifications = [
     certificateImage: "/assets/certifications/ethical-hacking.jpg",
     downloadName: "Rithanya_S_NPTEL_Ethical_Hacking_Certificate.jpg",
     credentialUrl: null
+  },
+  {
+    id: 15,
+    title: "R Training",
+    subtitle: "Spoken Tutorial — Score: 100.00% (2 Credits)",
+    issuer: "EduPyramids, SINE, IIT Bombay (Spoken Tutorial)",
+    category: "Programming Languages",
+    date: "November 16, 2026",
+    certificateImage: "/assets/certifications/r-training-iit-bombay.jpg",
+    downloadName: "Rithanya_S_IIT_Bombay_R_Training_Certificate.jpg",
+    credentialUrl: null
   }
 ];
 
