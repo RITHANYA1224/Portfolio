@@ -548,6 +548,24 @@ export const certifications = [
   }
 ];
 
+export const badges = [
+  {
+    id: 1,
+    name: "200 Days Badge 2026",
+    image: "/assets/badges/200-days-badge-2026.png"
+  },
+  {
+    id: 2,
+    name: "100 Days Badge 2026",
+    image: "/assets/badges/100-days-badge-2026.png"
+  },
+  {
+    id: 3,
+    name: "50 Days Badge 2026",
+    image: "/assets/badges/50-days-badge-2026.png"
+  }
+];
+
 export const beyondCode = [
   {
     title: "Problem Solving",
