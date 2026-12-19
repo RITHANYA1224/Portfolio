@@ -17,7 +17,7 @@ export const personalData = {
   careerObjective: "3rd-year B.Tech Information Technology student experienced in building full-stack applications with Java, Spring Boot, React, and MySQL, and in data analytics using Power BI. Built REST APIs, JWT authentication, and interactive dashboards across academic projects and a Data Analytics internship. Seeking software engineering, backend development, or data analytics internship and placement opportunities.",
   email: socialLinks.email,
   phone: socialLinks.phone,
-  resumePath: "/resume.pdf",
+  resumePath: "/resume.pdf?v=20261219",
   github: socialLinks.github,
   linkedin: socialLinks.linkedin,
   leetcode: socialLinks.leetcode,
