@@ -16,6 +16,7 @@ const Navbar = ({ onOpenResume }) => {
     { name: 'Experience', href: '#experience' },
     { name: 'Achievements', href: '#achievements' },
     { name: 'Certifications', href: '#certifications' },
+    { name: 'Badges', href: '#badges' },
     { name: 'Contact', href: '#contact' },
   ];
 
