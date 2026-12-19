@@ -563,6 +563,36 @@ export const badges = [
     id: 3,
     name: "50 Days Badge 2026",
     image: "/assets/badges/50-days-badge-2026.png"
+  },
+  {
+    id: 4,
+    name: "DCC November 2026",
+    image: "/assets/badges/dcc-november-2026.png"
+  },
+  {
+    id: 5,
+    name: "DCC October 2026",
+    image: "/assets/badges/dcc-october-2026.jpg"
+  },
+  {
+    id: 6,
+    name: "DCC September 2026",
+    image: "/assets/badges/dcc-september-2026.jpg"
+  },
+  {
+    id: 7,
+    name: "DCC August 2026",
+    image: "/assets/badges/dcc-august-2026.png"
+  },
+  {
+    id: 8,
+    name: "DCC July 2026",
+    image: "/assets/badges/dcc-july-2026.png"
+  },
+  {
+    id: 9,
+    name: "DCC June 2026",
+    image: "/assets/badges/dcc-june-2026.jpg"
   }
 ];
 

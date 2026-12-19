@@ -33,7 +33,7 @@ const Badges = () => {
               transition={{ duration: 0.3, delay: idx * 0.05 }}
               className="warm-card p-6 rounded-3xl flex flex-col items-center text-center group shadow-sm"
             >
-              <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-[#070A18]/80 border border-[#1F2442] group-hover:border-[#8B5CF6]/60 p-3 flex items-center justify-center transition-all">
+              <div className="w-28 h-32 sm:w-32 sm:h-36 rounded-2xl bg-[#23201F] border border-[#1F2442] group-hover:border-[#8B5CF6]/60 overflow-hidden flex items-center justify-center transition-all">
                 <img
                   src={badge.image}
                   alt={badge.name}
